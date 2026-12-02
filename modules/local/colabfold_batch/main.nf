@@ -6,7 +6,7 @@ process COLABFOLD_BATCH {
     container "ghcr.io/tlitfin/wisps-colabfold-batch:1.1"
 
     input:
-    tuple val(meta), path("alignment/*")
+    tuple val(meta), path(alignment, stageAs: 'alignment/*')
     path  ('params/*')
     val   numRec
 
