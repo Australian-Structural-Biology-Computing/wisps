@@ -9,7 +9,7 @@ process RUN_BOLTZ {
     container "nf-core/proteinfold_boltz:2.0.0"
 
     input:
-    tuple val(meta), path("fasta/*")
+    tuple val(meta), path(fasta, stageAs: 'fasta/*')
     path(alignments)
     path ('boltz2_aff.ckpt')
     path ('boltz2_conf.ckpt')
